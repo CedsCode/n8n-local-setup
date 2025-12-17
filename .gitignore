@@ -1,4 +1,2 @@
 .env
-
-#postgres files
 postgres/backups/

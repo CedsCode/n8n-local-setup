@@ -56,7 +56,8 @@ services:
       - no-new-privileges:true
     volumes:
     - db_storage:/var/lib/postgresql/data
-     # Database Backup
+    - ./init-data.sh:/docker-entrypoint-initdb.d/init-data.sh
+    # Database Backup
     - ./postgres/backups:/backups
     deploy:
       resources:
